@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 18 Nov 2026 12:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 11:58:39 GMT</lastBuildDate>
+    <item>
+      <title>The Best Bank in Germany for Expats in 2026</title>
+      <link>https://thepriceofgermany.com/best-bank-germany-expats</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/best-bank-germany-expats</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+      <category>Banking</category>
+      <description>I compared the five banks every expat in Germany ends up weighing, DKB, N26, ING, Commerzbank and Deutsche Bank, on the things that actually matter: real monthly fees, English signup, and whether a German landlord or Amt will accept the card. One is the best default for most foreigners.</description>
+      <media:content url="https://thepriceofgermany.com/assets/justin-photo.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/justin-photo.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Techno Was Born in Detroit. Now Berlin's Clubs Are Losing Money</title>
       <link>https://thepriceofgermany.com/techno-detroit-berlin-clubs-losing-money</link>
@@ -296,16 +306,6 @@
       <description>Torsten votes out of frustration. Andrea's US client already paused a contract over the same election. Same city, two very different bills, and a political cost nobody puts on a postcard.</description>
       <media:content url="https://i.ytimg.com/vi/DslOK7U93Q8/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/DslOK7U93Q8/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Germany Paid Her €1,200 a Month. America Paid Her $0.</title>
-      <link>https://thepriceofgermany.com/parental-leave-germany-vs-usa</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/parental-leave-germany-vs-usa</guid>
-      <pubDate>Mon, 17 Aug 2026 08:00:00 GMT</pubDate>
-      <category>Parental Leave</category>
-      <description>Same job title, same salary, due dates 11 days apart. Megan came home to $0. Julia came home to two-thirds of her paycheck, automatically, for over a year.</description>
-      <media:content url="https://i.ytimg.com/vi/uyJ7ZYZCn1I/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/uyJ7ZYZCn1I/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
