@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 11:58:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 14:01:42 GMT</lastBuildDate>
+    <item>
+      <title>After 12 Years in Germany: 7 Money Traps Americans Walk Into</title>
+      <link>https://thepriceofgermany.com/money-mistakes-americans-moving-to-germany</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/money-mistakes-americans-moving-to-germany</guid>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
+      <category>Expat money</category>
+      <description>Seven money mistakes Americans make when they move to Germany, from US taxes you still owe to the deposit and the exchange rate your bank hides.</description>
+      <media:content url="https://thepriceofgermany.com/assets/money-mistakes-thumbnail-brand.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/money-mistakes-thumbnail-brand.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>The Best Bank in Germany for Expats in 2026</title>
       <link>https://thepriceofgermany.com/best-bank-germany-expats</link>
@@ -296,16 +306,6 @@
       <description>Everyone still thinks German industry is unstoppable. Markus just found a layoff notice on the breakroom door. 272,000 industrial jobs gone since 2019, and the pain lands nothing like it would in the US.</description>
       <media:content url="https://i.ytimg.com/vi/STSjk98ZZCc/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/STSjk98ZZCc/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>What an AfD Win Really Costs Germany</title>
-      <link>https://thepriceofgermany.com/what-an-afd-win-costs-germany</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/what-an-afd-win-costs-germany</guid>
-      <pubDate>Wed, 19 Aug 2026 08:00:00 GMT</pubDate>
-      <category>Politics</category>
-      <description>Torsten votes out of frustration. Andrea's US client already paused a contract over the same election. Same city, two very different bills, and a political cost nobody puts on a postcard.</description>
-      <media:content url="https://i.ytimg.com/vi/DslOK7U93Q8/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/DslOK7U93Q8/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
