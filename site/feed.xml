@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 14:01:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:42:59 GMT</lastBuildDate>
+    <item>
+      <title>The Best VPN for Expats in Germany in 2026</title>
+      <link>https://thepriceofgermany.com/best-vpn-expats-germany</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/best-vpn-expats-germany</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Tools</category>
+      <description>Your US Netflix, Hulu and sometimes even your American bank login stop working the day you land in Germany. Here is how NordVPN, Surfshark, ExpressVPN, Proton VPN and CyberGhost compare on price, US streaming, device limits and privacy, and the one I would install first.</description>
+      <media:content url="https://thepriceofgermany.com/assets/justin-photo.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/justin-photo.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>After 12 Years in Germany: 7 Money Traps Americans Walk Into</title>
       <link>https://thepriceofgermany.com/money-mistakes-americans-moving-to-germany</link>
@@ -296,16 +306,6 @@
       <description>Germany announced a €10 billion tax cut, and Mara in Berlin and Kyle in Ohio both got a bit richer without knowing why. Open the number up and it is barely a tax cut at all.</description>
       <media:content url="https://i.ytimg.com/vi/-FBaIcCvodI/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/-FBaIcCvodI/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>The End of 'Made in Germany'? Why the Economic Engine is Breaking</title>
-      <link>https://thepriceofgermany.com/the-end-of-made-in-germany</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/the-end-of-made-in-germany</guid>
-      <pubDate>Thu, 20 Aug 2026 08:00:00 GMT</pubDate>
-      <category>Economy</category>
-      <description>Everyone still thinks German industry is unstoppable. Markus just found a layoff notice on the breakroom door. 272,000 industrial jobs gone since 2019, and the pain lands nothing like it would in the US.</description>
-      <media:content url="https://i.ytimg.com/vi/STSjk98ZZCc/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/STSjk98ZZCc/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

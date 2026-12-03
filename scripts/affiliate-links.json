@@ -141,6 +141,13 @@
       "category": "citizenship",
       "url": "https://einbuergerungsapp.de/r/thepriceofgermany",
       "notes": "Einbürgerungstest / citizenship-test practice app. Partner referral link; readers get 20% off at checkout with this link. No API — enter revenue manually."
+    },
+    "surfshark": {
+      "merchant": "Surfshark",
+      "network": "awin",
+      "category": "tools",
+      "url": "https://tidd.ly/4juJjuw",
+      "notes": "Surfshark VPN. Awin shortlink. Runner-up pick in the best-vpn-expats-germany post."
     }
   }
 }

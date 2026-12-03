@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T14:01:40.985Z",
+  "generatedAt": "2026-12-03T13:42:57.608Z",
   "links": [
     {
       "id": "adria",
@@ -200,6 +200,7 @@
       "network": "awin",
       "category": "tools",
       "pages": [
+        "best-vpn-expats-germany",
         "moving-to-germany-cost"
       ]
     },
@@ -210,6 +211,15 @@
       "category": "insurance",
       "pages": [
         "best-dental-insurance-germany"
+      ]
+    },
+    {
+      "id": "surfshark",
+      "merchant": "Surfshark",
+      "network": "awin",
+      "category": "tools",
+      "pages": [
+        "best-vpn-expats-germany"
       ]
     },
     {
