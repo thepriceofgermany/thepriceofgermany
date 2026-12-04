@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:42:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:52:10 GMT</lastBuildDate>
+    <item>
+      <title>German Health Insurance Exposed: What They Don't Tell You</title>
+      <link>https://thepriceofgermany.com/health-insurance-in-germany-explained</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/health-insurance-in-germany-explained</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>How public health insurance in Germany really works: what 17.5 percent of your salary buys, how to compare and switch your Krankenkasse, free family cover, what is covered, and the private insurance trap.</description>
+      <media:content url="https://thepriceofgermany.com/assets/health-insurance-thumbnail-brand.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/health-insurance-thumbnail-brand.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>The Best VPN for Expats in Germany in 2026</title>
       <link>https://thepriceofgermany.com/best-vpn-expats-germany</link>
@@ -296,16 +306,6 @@
       <description>Only 1 in 6 Germans own stocks, and Jana in Leipzig still parks her money in a savings account earning next to nothing. So why is she not broke? The real answer is stranger than the myth.</description>
       <media:content url="https://i.ytimg.com/vi/CdRsXYR-zJo/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/CdRsXYR-zJo/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Inside Germany's €10 Billion &quot;Tax Cut&quot; (It's Not Free Money)</title>
-      <link>https://thepriceofgermany.com/germany-10-billion-tax-cut</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/germany-10-billion-tax-cut</guid>
-      <pubDate>Thu, 20 Aug 2026 08:00:00 GMT</pubDate>
-      <category>Salary</category>
-      <description>Germany announced a €10 billion tax cut, and Mara in Berlin and Kyle in Ohio both got a bit richer without knowing why. Open the number up and it is barely a tax cut at all.</description>
-      <media:content url="https://i.ytimg.com/vi/-FBaIcCvodI/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/-FBaIcCvodI/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
