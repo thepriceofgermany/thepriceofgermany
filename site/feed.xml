@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:52:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:43:36 GMT</lastBuildDate>
+    <item>
+      <title>The Best Job Search Sites in Germany (LinkedIn, Indeed, StepStone and the Free One Nobody Mentions)</title>
+      <link>https://thepriceofgermany.com/best-job-search-sites-germany</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/best-job-search-sites-germany</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Jobs</category>
+      <description>Everyone opens LinkedIn and stops there. Here is where expats actually find work in Germany, which sites are worth your time, and the health insurance call you make the day you are hired.</description>
+      <media:content url="https://thepriceofgermany.com/assets/justin-photo.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/justin-photo.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>German Health Insurance Exposed: What They Don't Tell You</title>
       <link>https://thepriceofgermany.com/health-insurance-in-germany-explained</link>
@@ -296,16 +306,6 @@
       <description>Dana in Mississippi and Lukas near Dortmund get laid off the same week. A year later their bank accounts look nothing alike, and in some US states the laid-off worker out-earns the German.</description>
       <media:content url="https://i.ytimg.com/vi/HzF3dx1o9BQ/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/HzF3dx1o9BQ/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Why Germans Don't Invest and Still Retire Just Fine</title>
-      <link>https://thepriceofgermany.com/why-germans-dont-invest</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/why-germans-dont-invest</guid>
-      <pubDate>Thu, 20 Aug 2026 08:00:00 GMT</pubDate>
-      <category>Investing</category>
-      <description>Only 1 in 6 Germans own stocks, and Jana in Leipzig still parks her money in a savings account earning next to nothing. So why is she not broke? The real answer is stranger than the myth.</description>
-      <media:content url="https://i.ytimg.com/vi/CdRsXYR-zJo/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/CdRsXYR-zJo/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

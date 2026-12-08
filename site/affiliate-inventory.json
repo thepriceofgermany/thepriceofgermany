@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:52:28.066Z",
+  "generatedAt": "2026-12-08T11:43:32.282Z",
   "links": [
     {
       "id": "adria",
@@ -139,6 +139,15 @@
       "category": "insurance",
       "pages": [
         "best-dental-insurance-germany"
+      ]
+    },
+    {
+      "id": "feather-health",
+      "merchant": "Feather Insurance",
+      "network": "direct",
+      "category": "insurance",
+      "pages": [
+        "best-job-search-sites-germany"
       ]
     },
     {

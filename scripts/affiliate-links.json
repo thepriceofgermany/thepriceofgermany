@@ -37,6 +37,13 @@
       "url": "https://feather-insurance.com/dental-insurance?utm_source=the-price-of-germany",
       "notes": "Dental insurance (Zahnzusatzversicherung) landing page."
     },
+    "feather-health": {
+      "merchant": "Feather Insurance",
+      "network": "direct",
+      "category": "insurance",
+      "url": "https://feather-insurance.com/en-de/health-insurance?utm_source=the-price-of-germany",
+      "notes": "Health insurance hub (public/private/expat comparison tool), English signup. Used in the best-job-search-sites-germany post. Revenue via Feather dashboard."
+    },
     "getsafe": {
       "merchant": "Getsafe",
       "network": "direct",
