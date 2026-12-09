@@ -1,0 +1,35 @@
+NEWSLETTER FOR: 17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)
+Post: https://thepriceofgermany.com/money-changes-germany-2027
+Published: Dec 10, 2026
+
+=== COPY INTO MAILERLITE (Campaigns > Create campaign) ===
+
+Campaign name:   money-changes-germany-2027
+Subject line:    17 Money Changes in Germany in 2027
+Preview text:    The pension, health insurance and care insurance limits all go up at once in January.
+From:            The Price of Germany <contact@thepriceofgermany.com>
+Send to:         group "Website subscribers"
+
+--- Drag and drop editor blocks ---
+Image URL:       https://thepriceofgermany.com/assets/money-changes-2027-thumbnail-brand.jpg
+Small label:     Expat Money
+Headline:        17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)
+Body:            The pension, health insurance and care insurance limits all go up at once in January. Here are all 17 money changes coming in Germany in 2027, what each one costs you, and which ones still wait for a vote.
+Button 1 text:   Read the full breakdown
+Button 1 link:   https://thepriceofgermany.com/money-changes-germany-2027?utm_source=newsletter&utm_medium=email&utm_campaign=money-changes-germany-2027&utm_content=read
+Button 2 text:   Watch the video
+Button 2 link:   https://www.youtube.com/watch?v=LY2FmMQUq_w&utm_source=newsletter&utm_medium=email&utm_campaign=money-changes-germany-2027&utm_content=watch
+Sign-off:        Thanks for reading, Justin
+
+--- Subject line alternatives ---
+17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)
+New: 17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)
+The pension, health insurance and care insurance limits all go up at once in January.
+
+=== BEFORE YOU SEND ===
+1. Send a test email to yourself and open every link.
+2. Check the subject and preview text on your phone.
+3. Make sure the post is live on the site first (deployed).
+4. Schedule or send.
+
+If your MailerLite plan has the custom HTML editor, you can paste the contents of money-changes-germany-2027.html instead of using the blocks above.

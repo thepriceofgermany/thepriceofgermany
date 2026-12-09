@@ -4,31 +4,31 @@
  "guides": [
   {
    "title": "German Citizenship Checklist",
-   "desc": "Everything you need to apply for Einb\u00fcrgerung, step by step, made for expats living in Germany.",
+   "desc": "Everything you need to apply for Einbürgerung, step by step, made for expats living in Germany.",
    "file": "/downloads/german-citizenship-checklist-b2e8cf5038fd0f1f.pdf",
    "btn": "Download the checklist",
-   "meta": "6 pages \u00b7 Updated October 2026"
+   "meta": "6 pages · Updated October 2026"
   },
   {
    "title": "Tax Accounts Cheat Sheet",
-   "desc": "The five tax-advantaged accounts on one A4 page: bAV, Basisrente (R\u00fcrup), ETF savings plan, VL and the new Altersvorsorgedepot, with the German terms and the 2026 limits.",
+   "desc": "The five tax-advantaged accounts on one A4 page: bAV, Basisrente (Rürup), ETF savings plan, VL and the new Altersvorsorgedepot, with the German terms and the 2026 limits.",
    "file": "/downloads/germany-tax-advantaged-accounts-cheat-sheet-c8577fea4917d42b.pdf",
    "btn": "Download the cheat sheet",
-   "meta": "1 page \u00b7 Figures for 2026"
+   "meta": "1 page · Figures for 2026"
   },
   {
    "title": "Expat Investing Checklist",
    "desc": "Investing in Germany on one A4 page: the 7 expat hurdles, the German tax basics for 2026, questions for your broker and tax adviser, and the extra traps for Americans.",
    "file": "/downloads/investing-in-germany-expat-checklist-589ba014f7f02920.pdf",
    "btn": "Download the checklist",
-   "meta": "1 page \u00b7 Figures for 2026"
+   "meta": "1 page · Figures for 2026"
   },
   {
    "title": "Take Home Pay Worksheet",
    "desc": "Gross to net in Germany on one A4 page: the 2026 rates and ceilings for pension, unemployment, health and care insurance, the income tax formula, the 70,000 euro example and a column for your own numbers.",
    "file": "/downloads/take-home-pay-worksheet-c518c769ae11b55d.pdf",
    "btn": "Download the worksheet",
-   "meta": "1 page \u00b7 Figures for 2026"
+   "meta": "1 page · Figures for 2026"
   }
  ],
  "videos": [
@@ -71,6 +71,11 @@
    "title": "German Health Insurance Exposed: What They Don't Tell You",
    "post": "/health-insurance-in-germany-explained",
    "video": "https://youtu.be/fM1H_HV3ND8"
+  },
+  {
+   "title": "17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)",
+   "post": "/money-changes-germany-2027",
+   "video": "https://youtu.be/LY2FmMQUq_w"
   }
  ]
 }

@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:07:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:59:47 GMT</lastBuildDate>
+    <item>
+      <title>17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)</title>
+      <link>https://thepriceofgermany.com/money-changes-germany-2027</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/money-changes-germany-2027</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Expat Money</category>
+      <description>The pension, health insurance and care insurance limits all go up at once in January. Here are all 17 money changes coming in Germany in 2027, what each one costs you, and which ones still wait for a vote.</description>
+      <media:content url="https://thepriceofgermany.com/assets/money-changes-2027-thumbnail-brand.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/money-changes-2027-thumbnail-brand.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>The Best Job Search Sites in Germany (LinkedIn, Indeed, StepStone and the Free One Nobody Mentions)</title>
       <link>https://thepriceofgermany.com/best-job-search-sites-germany</link>
@@ -296,16 +306,6 @@
       <description>Lukas in Leipzig and Danielle in Austin both think they handle their own retirement. Only one is right. Germany is debating forcing freelancers to pay in; the US already does, with zero opt-out.</description>
       <media:content url="https://i.ytimg.com/vi/XZptDGN7LOE/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/XZptDGN7LOE/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Laid Off in Germany vs the US: What Nobody Tells Americans</title>
-      <link>https://thepriceofgermany.com/unemployment-benefits-germany-vs-usa</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/unemployment-benefits-germany-vs-usa</guid>
-      <pubDate>Sat, 29 Aug 2026 08:00:00 GMT</pubDate>
-      <category>Insurance</category>
-      <description>Dana in Mississippi and Lukas near Dortmund get laid off the same week. A year later their bank accounts look nothing alike, and in some US states the laid-off worker out-earns the German.</description>
-      <media:content url="https://i.ytimg.com/vi/HzF3dx1o9BQ/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/HzF3dx1o9BQ/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
