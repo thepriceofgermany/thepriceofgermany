@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:59:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:14:36 GMT</lastBuildDate>
+    <item>
+      <title>Top 10 Companies Hiring English Speakers in Germany (No German Required, Mostly)</title>
+      <link>https://thepriceofgermany.com/top-companies-hiring-english-speakers-germany</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/top-companies-hiring-english-speakers-germany</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Jobs</category>
+      <description>You do not need perfect German to work here, you need the right employer. Ten big companies where English is a normal working language, what they hire for, and the catch on each.</description>
+      <media:content url="https://thepriceofgermany.com/assets/justin-photo.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/justin-photo.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>17 Money Changes in Germany in 2027 (Pension, Health Insurance, Tax)</title>
       <link>https://thepriceofgermany.com/money-changes-germany-2027</link>
@@ -296,16 +306,6 @@
       <description>A €3,000 drone crashed near Leipzig's airport in August 2026. It never even went off. It still cost two countries consulates, diplomats, and billions of euros. Here is the real bill, and who quietly pays it.</description>
       <media:content url="https://i.ytimg.com/vi/eXezhUTW5bA/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/eXezhUTW5bA/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Germany Might Force Freelancers Into Pensions, America Already Did</title>
-      <link>https://thepriceofgermany.com/freelancers-pensions-germany-vs-usa</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/freelancers-pensions-germany-vs-usa</guid>
-      <pubDate>Wed, 02 Sep 2026 08:00:00 GMT</pubDate>
-      <category>Insurance</category>
-      <description>Lukas in Leipzig and Danielle in Austin both think they handle their own retirement. Only one is right. Germany is debating forcing freelancers to pay in; the US already does, with zero opt-out.</description>
-      <media:content url="https://i.ytimg.com/vi/XZptDGN7LOE/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/XZptDGN7LOE/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
