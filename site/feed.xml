@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:14:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:30:41 GMT</lastBuildDate>
+    <item>
+      <title>Germany Is Going Downhill: What It Means for Your Pay, Rent and Pension</title>
+      <link>https://thepriceofgermany.com/germany-going-downhill</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/germany-going-downhill</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Economy</category>
+      <description>Growth is close to zero and unemployment is high, but real wages rose and asking rents are almost flat after inflation. Here is what the decline means for your paycheck, your rent and your pension.</description>
+      <media:content url="https://thepriceofgermany.com/assets/germany-going-downhill-thumbnail-brand.jpg" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/germany-going-downhill-thumbnail-brand.jpg" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Top 10 Companies Hiring English Speakers in Germany (No German Required, Mostly)</title>
       <link>https://thepriceofgermany.com/top-companies-hiring-english-speakers-germany</link>
@@ -296,16 +306,6 @@
       <description>Two babies born the same week, one in Germany, one in Ohio. By 18, their parents will have spent wildly different amounts. Here is the real 18-year ledger, category by category.</description>
       <media:content url="https://i.ytimg.com/vi/BvqaijWlb28/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/BvqaijWlb28/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>How a €3,000 Drone Cost Germany Billions, And Who Really Pays</title>
-      <link>https://thepriceofgermany.com/drone-cost-germany-billions</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/drone-cost-germany-billions</guid>
-      <pubDate>Thu, 03 Sep 2026 08:00:00 GMT</pubDate>
-      <category>Politics</category>
-      <description>A €3,000 drone crashed near Leipzig's airport in August 2026. It never even went off. It still cost two countries consulates, diplomats, and billions of euros. Here is the real bill, and who quietly pays it.</description>
-      <media:content url="https://i.ytimg.com/vi/eXezhUTW5bA/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/eXezhUTW5bA/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
