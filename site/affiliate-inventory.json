@@ -75,19 +75,6 @@
       ]
     },
     {
-      "id": "einbuergerungsapp",
-      "merchant": "Einbürgerungsapp",
-      "network": "direct",
-      "category": "citizenship",
-      "pages": [
-        "checklist",
-        "citizenship-checklist-thanks",
-        "free-guides",
-        "moving-to-germany-cost",
-        "study-in-germany-vs-usa"
-      ]
-    },
-    {
       "id": "elevenlabs",
       "merchant": "ElevenLabs",
       "network": "direct",
