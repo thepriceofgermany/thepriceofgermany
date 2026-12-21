@@ -6,7 +6,17 @@
     <atom:link href="https://thepriceofgermany.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Videos, guides and cost breakdowns about life and money in Germany.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:47:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:42:25 GMT</lastBuildDate>
+    <item>
+      <title>How to Compare Your Salary in Germany (and Find Out If You Are Underpaid)</title>
+      <link>https://thepriceofgermany.com/how-to-compare-your-salary-in-germany</link>
+      <guid isPermaLink="true">https://thepriceofgermany.com/how-to-compare-your-salary-in-germany</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+      <category>Salary</category>
+      <description>Nine free places to check your pay, the rule of three, and a 5 step method that turns them into one fair salary range for your job, plus a free Salary Check List.</description>
+      <media:content url="https://thepriceofgermany.com/assets/salary-check-guide-og.png" medium="image" />
+      <enclosure url="https://thepriceofgermany.com/assets/salary-check-guide-og.png" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Germany Is Going Downhill: What It Means for Your Pay, Rent and Pension</title>
       <link>https://thepriceofgermany.com/germany-going-downhill</link>
@@ -296,16 +306,6 @@
       <description>Mara in Chemnitz and Paul near Munich, same graduating class, nearly the same salary. 36 years after reunification they live completely different financial lives, and the reason is not the paycheck.</description>
       <media:content url="https://i.ytimg.com/vi/ZhPe36-7Dgs/maxresdefault.jpg" medium="image" />
       <enclosure url="https://i.ytimg.com/vi/ZhPe36-7Dgs/maxresdefault.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>The True Cost of Raising a Kid: Germany vs the US (18 Years)</title>
-      <link>https://thepriceofgermany.com/cost-of-raising-a-child-germany-vs-usa</link>
-      <guid isPermaLink="true">https://thepriceofgermany.com/cost-of-raising-a-child-germany-vs-usa</guid>
-      <pubDate>Tue, 08 Sep 2026 08:00:00 GMT</pubDate>
-      <category>Childcare</category>
-      <description>Two babies born the same week, one in Germany, one in Ohio. By 18, their parents will have spent wildly different amounts. Here is the real 18-year ledger, category by category.</description>
-      <media:content url="https://i.ytimg.com/vi/BvqaijWlb28/maxresdefault.jpg" medium="image" />
-      <enclosure url="https://i.ytimg.com/vi/BvqaijWlb28/maxresdefault.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
