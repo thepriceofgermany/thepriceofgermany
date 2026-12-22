@@ -434,6 +434,45 @@
     cursor: pointer;
     transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
   }
+  .filter-bar.enhanced { display: none; }
+  .cat-nav { margin-bottom: 26px; }
+  .cat-tabs {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+  }
+  .cat-tab {
+    text-align: left;
+    background: var(--paper);
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    color: var(--ink);
+    font: inherit;
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+  }
+  .cat-tab:hover { border-color: var(--coral); transform: translateY(-1px); }
+  .cat-tab .ct-name { display: block; font-weight: 700; font-size: 0.95rem; line-height: 1.2; }
+  .cat-tab .ct-count {
+    display: block; margin-top: 4px;
+    font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+    letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-soft);
+  }
+  .cat-tab.active { background: var(--coral); border-color: var(--coral); color: #fff; }
+  .cat-tab.active .ct-count { color: rgba(255,255,255,0.85); }
+  .cat-subs {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line);
+  }
+  .cat-subs[hidden] { display: none; }
+  .cat-subs .chip { flex: 0 0 auto; }
+  @media (max-width: 980px) {
+    .cat-tabs { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .cat-tabs { grid-template-columns: repeat(2, 1fr); }
+  }
   .chip:hover { border-color: var(--coral); color: var(--ink); }
   .chip.active {
     background: var(--coral);
@@ -1609,30 +1648,131 @@
 <script>
   (function () {
     var LIMIT = 4;
+    var bar = document.querySelector('.filter-bar');
     var chips = document.querySelectorAll('.filter-bar .chip');
     var cards = document.querySelectorAll('.grid .tag-card');
     var moreWrap = document.querySelector('.more-wrap');
     var moreBtn = document.getElementById('see-more');
-    var filter = 'all';
+    var filter = 'all';   // 'all' | 'g:<group>' | '<category>'
     var expanded = false;
+
+    // Category groups. Categories not listed fall into "More".
+    var GROUPS = [
+      { id: 'money', label: 'Money & Work', cats: ['salary', 'jobs', 'banking', 'expat-money', 'economy'] },
+      { id: 'living', label: 'Living in Germany', cats: ['cost-of-living', 'housing', 'relocation', 'culture', 'tools'] },
+      { id: 'family', label: 'Family', cats: ['childcare', 'parental-leave', 'education'] },
+      { id: 'health', label: 'Insurance & Health', cats: ['insurance', 'healthcare'] },
+      { id: 'invest', label: 'Investing & Retirement', cats: ['investing', 'pensions'] },
+      { id: 'politics', label: 'Politics', cats: ['politics'] }
+    ];
+    var chipByCat = {};
+    chips.forEach(function (c) { chipByCat[c.getAttribute('data-filter')] = c; });
+    var known = {};
+    GROUPS.forEach(function (g) { g.cats.forEach(function (k) { known[k] = 1; }); });
+    var extra = Object.keys(chipByCat).filter(function (k) { return k !== 'all' && !known[k]; });
+    if (extra.length) GROUPS.push({ id: 'more', label: 'More', cats: extra });
+
+    function catsOf(group) {
+      return group.cats.filter(function (k) { return chipByCat[k]; });
+    }
+    function countFor(cats) {
+      var n = 0;
+      cards.forEach(function (c) { if (cats.indexOf(c.getAttribute('data-cat')) > -1) n++; });
+      return n;
+    }
+    function groupOf(cat) {
+      for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i].cats.indexOf(cat) > -1) return GROUPS[i];
+      return null;
+    }
+
+    var nav = document.createElement('div');
+    nav.className = 'cat-nav';
+    var tabs = document.createElement('div');
+    tabs.className = 'cat-tabs';
+    var subs = document.createElement('div');
+    subs.className = 'cat-subs';
+    subs.hidden = true;
+    nav.appendChild(tabs);
+    nav.appendChild(subs);
+    bar.classList.add('enhanced');
+    bar.parentNode.insertBefore(nav, bar.nextSibling);
+
+    function tab(label, count, key) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'cat-tab';
+      b.setAttribute('data-key', key);
+      b.innerHTML = '<span class="ct-name"></span><span class="ct-count"></span>';
+      b.querySelector('.ct-name').textContent = label;
+      b.querySelector('.ct-count').textContent = count + (count === 1 ? ' report' : ' reports');
+      return b;
+    }
+    tabs.appendChild(tab('All', cards.length, 'all'));
+    GROUPS.forEach(function (g) {
+      var cats = catsOf(g);
+      if (cats.length) tabs.appendChild(tab(g.label, countFor(cats), 'g:' + g.id));
+    });
+
+    function activeGroup() {
+      if (filter.indexOf('g:') === 0) return GROUPS.filter(function (g) { return 'g:' + g.id === filter; })[0];
+      if (filter !== 'all') return groupOf(filter);
+      return null;
+    }
+
+    function renderNav() {
+      var g = activeGroup();
+      tabs.querySelectorAll('.cat-tab').forEach(function (t) {
+        var k = t.getAttribute('data-key');
+        t.classList.toggle('active', g ? k === 'g:' + g.id : k === 'all');
+      });
+      subs.innerHTML = '';
+      var cats = g ? catsOf(g) : [];
+      subs.hidden = !(g && cats.length > 1);
+      if (subs.hidden) return;
+      var all = document.createElement('button');
+      all.type = 'button';
+      all.className = 'chip' + (filter === 'g:' + g.id ? ' active' : '');
+      all.textContent = 'All ' + g.label;
+      all.addEventListener('click', function () { filter = 'g:' + g.id; render(); });
+      subs.appendChild(all);
+      cats.forEach(function (k) {
+        var n = countFor([k]);
+        if (!n) return;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip' + (filter === k ? ' active' : '');
+        b.textContent = chipByCat[k].textContent + ' (' + n + ')';
+        b.addEventListener('click', function () { filter = k; render(); });
+        subs.appendChild(b);
+      });
+    }
+
+    function matches(card) {
+      if (filter === 'all') return true;
+      var cat = card.getAttribute('data-cat');
+      if (filter.indexOf('g:') === 0) {
+        var g = activeGroup();
+        return !!g && g.cats.indexOf(cat) > -1;
+      }
+      return cat === filter;
+    }
 
     function render() {
       cards.forEach(function (card, i) {
-        var match = filter === 'all' || card.getAttribute('data-cat') === filter;
-        card.hidden = !(match && (filter !== 'all' || expanded || i < LIMIT));
+        card.hidden = !(matches(card) && (filter !== 'all' || expanded || i < LIMIT));
       });
       // The button only applies to the unfiltered view and only if there is more to show.
       moreWrap.hidden = !(filter === 'all' && cards.length > LIMIT);
       moreBtn.textContent = expanded ? 'Show fewer reports' : 'See all ' + cards.length + ' reports';
       moreBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      renderNav();
     }
 
-    chips.forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        filter = chip.getAttribute('data-filter');
-        chips.forEach(function (c) { c.classList.toggle('active', c === chip); });
-        render();
-      });
+    tabs.addEventListener('click', function (e) {
+      var t = e.target.closest('.cat-tab');
+      if (!t) return;
+      filter = t.getAttribute('data-key');
+      render();
     });
 
     moreBtn.addEventListener('click', function () {
