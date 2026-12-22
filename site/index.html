@@ -438,7 +438,7 @@
   .cat-nav { margin-bottom: 26px; }
   .cat-tabs {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 10px;
   }
   .cat-tab {
@@ -1658,7 +1658,8 @@
 
     // Category groups. Categories not listed fall into "More".
     var GROUPS = [
-      { id: 'money', label: 'Money & Work', cats: ['salary', 'jobs', 'banking', 'expat-money', 'economy'] },
+      { id: 'work', label: 'Jobs & Pay', cats: ['salary', 'jobs'] },
+      { id: 'money', label: 'Money & Economy', cats: ['banking', 'expat-money', 'economy'] },
       { id: 'living', label: 'Living in Germany', cats: ['cost-of-living', 'housing', 'relocation', 'culture', 'tools'] },
       { id: 'family', label: 'Family', cats: ['childcare', 'parental-leave', 'education'] },
       { id: 'health', label: 'Insurance & Health', cats: ['insurance', 'healthcare'] },
